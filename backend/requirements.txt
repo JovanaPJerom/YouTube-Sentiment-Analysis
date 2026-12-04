@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+requests>=2.31
+python-dotenv>=1.0
+emoji>=2.10
+pydantic>=2.5
+transformers>=4.40
+torch>=2.2

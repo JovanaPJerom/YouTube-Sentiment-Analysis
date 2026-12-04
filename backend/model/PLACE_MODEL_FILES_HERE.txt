@@ -1,0 +1,12 @@
+Unzip your fine-tuned model (yt-sentiment-distilbert.zip from Colab) and put its
+files directly in this folder, so that you see:
+
+  backend/model/config.json
+  backend/model/model.safetensors        (or pytorch_model.bin)
+  backend/model/tokenizer.json
+  backend/model/tokenizer_config.json
+  backend/model/vocab.txt
+  backend/model/special_tokens_map.json  (if present)
+
+config.json must sit directly inside "model", not in a sub-folder.
+You can delete this text file afterwards.
